@@ -1,0 +1,89 @@
+.addressListModalParent {
+  width: 100vw;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 1;
+}
+
+.addressListModalBox {
+  position: relative;
+  width: 30vw;
+  height: auto;
+  background-color: white;
+  padding: 2vw 1vw;
+  border: solid rgb(216, 216, 216) 0.5px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 0 0 9999px #21212179;
+}
+
+.addressListModalHeading {
+  text-align: center;
+  font-family: sans-serif;
+  font-weight: bolder;
+  color: #ed54a4;
+  margin-bottom: 0;
+  padding-bottom: 2vh;
+  border-bottom: 1px solid rgb(173, 173, 173);
+}
+
+.addressListModalAddress {
+  padding-top: 1vh;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  border-bottom: 1px solid rgb(173, 173, 173);
+  cursor: pointer;
+}
+
+.addressListModalAddress:hover {
+  background-color: rgb(241, 241, 241);
+}
+
+.addressListModalAddress.selected {
+  background-color: rgb(216, 216, 216);
+  color: black;
+}
+
+.addressListModalData {
+  margin: 2vh;
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addressListModalBtnContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3vh;
+}
+
+.addressListModalCancelBtn {
+  background-color: #d3d3d3;
+  border: none;
+  padding: 1vh 2.5vw;
+  cursor: pointer;
+  font-size: medium;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.addressListModalSelectBtn {
+  background-color: #ed54a4;
+  color: white;
+  border: none;
+  padding: 1vh 2.5vw;
+  cursor: pointer;
+  font-size: medium;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.addressListModalSelectBtn:disabled {
+  background-color: #f2a5d1;
+  cursor: not-allowed;
+}

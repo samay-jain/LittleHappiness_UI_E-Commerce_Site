@@ -1,0 +1,105 @@
+
+.roundSpinnerContainer{
+    width: 86vw;
+    height: 50vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+@keyframes ldio-x2uulkbinbj {
+    0% { transform: rotate(0) }
+    100% { transform: rotate(360deg) }
+  }
+  .ldio-x2uulkbinbj div { 
+    box-sizing: border-box!important
+}
+  .ldio-x2uulkbinbj > div {
+    position: absolute;
+    width: 156.17000000000002px;
+    height: 156.17000000000002px;
+    top: 2.415px;
+    left: 2.415px;
+    border-radius: 50%;
+    border: 11.270000000000001px solid #000;
+    border-color: #ed54a4 transparent #ed54a4 transparent;
+    animation: ldio-x2uulkbinbj 1s linear infinite;
+  }
+  
+  .ldio-x2uulkbinbj > div:nth-child(2), .ldio-x2uulkbinbj > div:nth-child(4) {
+    width: 130.41px;
+    height: 130.41px;
+    top: 15.295000000000002px;
+    left: 15.295000000000002px;
+    animation: ldio-x2uulkbinbj 1s linear infinite reverse;
+  }
+  .ldio-x2uulkbinbj > div:nth-child(2) {
+    border-color: transparent #00a78e transparent #00a78e
+  }
+  .ldio-x2uulkbinbj > div:nth-child(3) { border-color: transparent }
+  .ldio-x2uulkbinbj > div:nth-child(3) div {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: rotate(45deg);
+  }
+  .ldio-x2uulkbinbj > div:nth-child(3) div:before, .ldio-x2uulkbinbj > div:nth-child(3) div:after { 
+    content: "";
+    display: block;
+    position: absolute;
+    width: 11.270000000000001px;
+    height: 11.270000000000001px;
+    top: -11.270000000000001px;
+    left: 61.18000000000001px;
+    background: #ed54a4;
+    border-radius: 50%;
+    box-shadow: 0 144.9px 0 0 #ed54a4;
+  }
+  .ldio-x2uulkbinbj > div:nth-child(3) div:after {
+    left: -11.270000000000001px;
+    top: 61.18000000000001px;
+    box-shadow: 144.9px 0 0 0 #ed54a4;
+  }
+  
+  .ldio-x2uulkbinbj > div:nth-child(4) { border-color: transparent; }
+  .ldio-x2uulkbinbj > div:nth-child(4) div {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: rotate(45deg);
+  }
+  .ldio-x2uulkbinbj > div:nth-child(4) div:before, .ldio-x2uulkbinbj > div:nth-child(4) div:after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 11.270000000000001px;
+    height: 11.270000000000001px;
+    top: -11.270000000000001px;
+    left: 48.300000000000004px;
+    background: #00a78e;
+    border-radius: 50%;
+    box-shadow: 0 119.14px 0 0 #00a78e;
+  }
+  .ldio-x2uulkbinbj > div:nth-child(4) div:after {
+    left: -11.270000000000001px;
+    top: 48.300000000000004px;
+    box-shadow: 119.14px 0 0 0 #00a78e;
+  }
+  .loadingio-spinner-double-ring-nq4q5u6dq7r {
+    width: 161px;
+    height: 161px;
+    display: inline-block;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .ldio-x2uulkbinbj {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform: translateZ(0) scale(1);
+    backface-visibility: hidden;
+    transform-origin: 0 0; 
+  }

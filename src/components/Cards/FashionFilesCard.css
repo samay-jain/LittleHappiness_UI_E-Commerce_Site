@@ -1,0 +1,35 @@
+.fashionFilesCardParentContainer{
+    max-width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1vh;
+    padding-bottom: 0.9vh;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.fashionFilesCardParentContainer h4{
+    margin-top: 0.5vh;
+    margin-bottom: 0.5vh;
+    padding: 0vh;
+}
+.fashionFilesCardRow{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    border-color: solid black;
+}
+.fashionFilesCardColumn{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.fashionFilesCardImage{
+    max-width: 100%;
+    height: auto;
+}

@@ -1,0 +1,121 @@
+.filterSideBarContainer {
+    width: 90%;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 3vh;
+}
+.filterSideBarRow{
+    width: 90%;
+    padding: 1vh 1vw;
+    margin-top: 1vh;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+
+.filterSideBarHeadingAndIconContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    margin-bottom: 2vh;
+    margin-top: 2vh;
+}
+.filterSideBarHeading, .filterSideBarSortHeading {
+    font-size: large;
+    font-weight: bold;
+    margin-bottom: 16px;
+    margin: 0;
+    padding: 0;
+}
+.filterSideBarFilterIcon, .filterSideBarSortIcon{
+    max-width: 10%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.filterSideBarLabel {
+    display: block;
+    font-size: medium;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.filterSideBarSelect {
+    width: 100%;
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #ed54a4;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #ed54a4;
+    background-color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+.filterSideBarSelect:focus{
+    outline: #ed54a4 solid 1px;
+}
+.filterSideBarSelect option{
+    color: #ed54a4;
+    background-color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+.filterSideBarSelect option::backdrop{
+    background-color: #ed54a4;
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+
+
+
+
+
+.filterSideBarSortOptions {
+    display: flex;
+    flex-direction: column;
+}
+.filterSideBarCheckboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.filterSideBarCheckbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+.filterSideBarClearBtnContainer {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    margin-top: 3vh;
+}
+.filterSideBarClearBtn {
+    padding: 0.5rem 0.5rem;
+    background-color: transparent;
+    color: #ed54a4;
+    border: none;
+    border: 1px solid #ed54a4;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    font-weight: bold;
+    font-size: medium;
+
+}
+.filterSideBarClearBtn:hover {
+    padding: 0.5rem;
+    color: white;
+    background-color: #ed54a4;
+    border: 1px solid #ed54a4;
+}

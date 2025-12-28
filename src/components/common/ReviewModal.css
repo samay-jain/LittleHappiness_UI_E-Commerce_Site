@@ -1,0 +1,113 @@
+
+.reviewModalParentContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; 
+}
+
+
+.reviewModalBox {
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    max-width: 800px;
+    width: 90%;
+    height: 80vh;
+    padding: 30px;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.reviewModalHeading{
+    margin: 0;
+    margin-bottom: 3vh;
+    padding: 0;
+    text-align: left;
+}
+
+.reviewModalCloseButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: #ed54a4;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 6px 14px;
+    border: solid #ed54a4;
+    border-radius: 4px;
+    padding-top: 4px;
+}
+
+.reviewModalCloseButton:hover {
+    background-color: #ed54a4; 
+    color: #fff;
+}
+
+
+.reviewModalLeftImageSpace {
+    width: 70%;
+    flex: 0 0 150px;
+    margin-right: 20px;
+}
+
+.reviewModalLeftImageSpace img {
+    max-width: 33vw;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.reviewModalRightTextSpace {
+    width: 30%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 6vh;
+}
+
+
+.reviewCardName {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+.reviewCardComment {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+
+.reviewCardStars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 10px;
+}
+
+.reviewCardStarFilled {
+    color: #FBBF24; 
+}
+
+.reviewCardStarEmpty {
+    color: #d1d5db; 
+}
+
+
+.reviewCardComment {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.5;
+}

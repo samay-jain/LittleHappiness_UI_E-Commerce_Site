@@ -1,0 +1,151 @@
+.addressPageContainer {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  background-color: rgb(246, 246, 246);
+}
+
+.contentWrapper {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.addressPageCardsHeading {
+  width: 100%;
+  margin-top: 1.5vh;
+  text-align: center;
+}
+.addressFormHeading {
+  margin-top: 1vh;
+}
+.addressFormContainer {
+  width: 35%;
+  height: max-content;
+  padding: 2vw;
+  padding-top: 1vh;
+  background-color: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.addressFormContainer input {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 2vh;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: medium;
+}
+
+.addressFormContainer button {
+  width: 100%;
+  padding: 2vh;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: small;
+  font-weight: bold;
+}
+
+.addressFormContainer button:hover {
+  background-color: #45a049;
+}
+.addressPageFormBtnHolder {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 2vw;
+}
+.addressPageFormBtnRedColor {
+  background-color: rgb(255, 162, 56) !important;
+}
+.addressPageFormBtnRedColor:hover {
+  background-color: rgb(255, 136, 1) !important;
+}
+
+.addressCardsContainer {
+  width: 55%;
+  min-width: 10vw;
+  height: max-content;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding-bottom: 1.5vh;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1vh;
+}
+
+.addressCards {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2vh;
+  justify-content: center;
+}
+
+.addressCard {
+  width: 20vw;
+  padding: 2vh;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.addressCard h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.addressCard p {
+  margin: 5px 0;
+}
+.addressPageAddressCardBtnContainer {
+  max-width: max-content;
+  height: max-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.addressCard button {
+  margin-top: 1vh;
+  width: max-content;
+  padding: 1vh 2vw;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: small;
+  font-weight: bold;
+  margin-right: 1vw;
+}
+.addressPageEditBtn {
+  color: #ed54a4;
+  background-color: white;
+  border: 1px solid #ed54a4;
+}
+.addressPageDeleteBtn {
+  border: none;
+  background-color: #ed54a4;
+  color: white;
+}

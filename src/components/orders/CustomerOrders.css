@@ -1,0 +1,327 @@
+.customerOrdersH2Heading {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2vh;
+}
+.customerOrdersH2Center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.customerOrdersContainer {
+    width: 100%;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: #f9f9f9;
+}
+
+.customerOrdersList {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+}
+
+.customerOrdersOrderCard {
+    background: #fff;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 27vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.customerOrdersOrderDetails {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+}
+.customerOrdersOrderDetails p{
+    margin-top: 0;
+}
+
+.customerOrdersShippingAddress, .customerOrdersShippingAddress p{
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.customerOrdersProductsPurchasedHeading{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.customerOrdersDivider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+  }
+  
+.customerOrdersProductsContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0% 1%;
+}
+
+.customerOrdersProductCard {
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    max-width: 5vw;
+    min-height: 5vh;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.customerOrdersProductCard:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.customerOrdersProductCard p {
+    margin: 0.5vh;
+}
+.customerOrderSize, .customerOrderColor{
+    font-size: small;
+    font-weight: bold;
+    color: #565656;
+}
+
+.customerOrdersProductImage {
+    max-width: 5vw;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.customerOrdersReviewPanel {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 250px;
+    background: #fff;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    border-top-left-radius: 10px;
+    transform: translateY(100%);
+    animation: slideUp 0.3s forwards;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 1vh 2vw;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.customerOrdersReviewHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.customerOrdersReviewPanel p{
+    margin: 0;
+    padding: 0;
+}
+.customerOrdersCloseIcon {
+    cursor: pointer;
+}
+
+.customerOrdersReviewPopupData{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.customerOrdersReviewProductImage {
+    max-width: 60%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.customerOrdersRatingContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    color: #ed54a4;
+}
+
+.customerOrdersReviewInput {
+    width: 18vw;
+    padding: 2vh;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.customerOrdersImageUpload {
+    width: 18vw;
+    margin-top: 10px;
+}
+
+.customerOrdersSaveReview {
+    width: 18vw;
+    margin-top: 1vh;
+    margin-bottom: 2vh;
+    padding: 8px 10px;
+    border: none;
+    background: #ed54a4;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.customerOrdersSaveReview:hover {
+    background: #fc3099;
+}
+
+
+
+
+
+.customerOrdersFilterBar {
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+    justify-content: center;
+    margin-bottom: 3vh;
+    width: 100%;
+    padding: 1vh 0;
+}
+
+.customerOrdersSearchInput {
+    width: 20vw;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.customerOrdersSearchInput:focus {
+    border-color: #ed54a4;
+}
+
+.customerOrdersSortSelect {
+    width: 15vw;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.customerOrdersSortSelect:focus {
+    border-color: #ed54a4;
+}
+
+.customerOrdersSortSelect option {
+    font-size: 1rem;
+    padding: 12px;
+    background-color: #fff;
+    color: #555;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+.customerOrdersSortSelect option:hover {
+    background-color: #f0f0f0;
+}
+@media (max-width: 768px) {
+    .customerOrdersFilterBar {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5vh;
+    }
+
+    .customerOrdersSearchInput,
+    .customerOrdersSortSelect {
+        width: 80vw;
+    }
+}
+
+
+.customerOrdersDatePicker {
+    width: 15vw;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.customerOrdersDatePicker:focus {
+    border-color: #ed54a4;
+    box-shadow: 0 2px 8px rgba(237, 84, 164, 0.3);
+}
+@media (max-width: 768px) {
+    .customerOrdersDatePicker {
+        width: 80vw;
+    }
+}
+
+
+.customerOrderDownloadReceiptBtnContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.customerOrderDownloadReceiptBtn{
+    margin: 0;
+    width: max-content;
+    height: max-content;
+    padding: 1vh;
+    border: #ed54a4 solid 1px;
+    border-radius: 4px;
+    color: #ed54a4;
+    background-color: white;
+    font-weight: bold;
+}
+.customerOrderDownloadReceiptBtn:hover{
+    background-color: #ed54a4;
+    color: white;
+}
+
+
+
+
+.customerOrdersHeadingAndImageContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.customerOrdersOrdersListImage{
+    max-width: 18vw;
+    height: auto;
+}

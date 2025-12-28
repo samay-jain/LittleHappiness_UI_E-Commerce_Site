@@ -1,0 +1,68 @@
+.footerPageContainer {
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.footerPagePopularSearches h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footerPagePopularSearches p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+.footerPagePopularSearches a {
+    color: #0073e6;
+    text-decoration: none;
+}
+
+.footerPagePopularSearches a:hover {
+    text-decoration: underline;
+}
+.footerPageComponentRow{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.footerPageHelp, .footerPageSupport, .footerPageDownloadApps, 
+.footerPageConnect, .footerPageInfo {
+    margin: 15px 0;
+}
+
+.footerPageHelp p, .footerPageSupport p, 
+.footerPageDownloadApps p, .footerPageConnect p {
+    font-weight: bold;
+}
+
+.footerPageHelp a, .footerPageSupport a, 
+.footerPageDownloadApps a, .footerPageConnect a, 
+.footerPageInfo a {
+    color: #0073e6;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footerPageHelp a:hover, .footerPageSupport a:hover, 
+.footerPageDownloadApps a:hover, .footerPageConnect a:hover, 
+.footerPageInfo a:hover {
+    text-decoration: underline;
+}
+
+.footerPageDownloadApps div, .footerPageConnect div, .footerPageInfo div {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.footerPageInfo {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    font-size: 0.8em;
+}

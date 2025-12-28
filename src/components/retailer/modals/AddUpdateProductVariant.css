@@ -1,0 +1,159 @@
+.addUpdateProductVariantParentContainer {
+  position: absolute;
+  top: 11vh;
+  right: 13%;
+  width: 400px;
+  background: white;
+  backdrop-filter: blur(10px);
+  border-radius: 6px;
+  padding: 1% 2%;
+  font-family: sans-serif;
+  box-shadow: 0 0 0 9999px #21212179;
+  z-index: 1000;
+}
+
+.addUpdateProductVariantParentContainer h3 {
+  font-size: 22px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.addUpdateProductVariantInputForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.addUpdateProductVariantRow {
+  display: flex;
+  gap: 10px;
+}
+
+.addUpdateProductVariantVerticalCol {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.addUpdateProductVariantSelect,
+.addUpdateProductVariantInput {
+  max-block-size: fit-content;
+  flex: 1;
+  padding: 10px 0;
+  font-size: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: 0.3s;
+  text-indent: 1vw;
+}
+.addUpdateProductVariantSelect {
+  text-indent: 10px;
+}
+
+.addUpdateProductVariantSelect:hover,
+.addUpdateProductVariantInput:hover {
+  border-color: #ed54a4;
+}
+
+.addUpdateProductVariantSelect:focus,
+.addUpdateProductVariantInput:focus {
+  outline: none;
+  border-color: #ed54a4;
+}
+
+.addUpdateProductVariantFileInput {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+}
+
+.addUpdateProductVariantImagePreviewContainer {
+  width: max-content;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 4px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+.addUpdateProductVariantImagePreview {
+  max-width: 12vw;
+  height: auto;
+  margin-bottom: 0;
+  border-radius: 4px;
+}
+
+.addUpdateProductVariantSubmitButton {
+  padding: 12px;
+  background-color: white;
+  color: #ed54a4;
+  font-size: 16px;
+  font-weight: bold;
+  border: 1px solid #ed54a4;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+.addUpdateProductVariantSubmitButton:hover {
+  background: #ed54a4;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -55%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media (max-width: 450px) {
+  .addUpdateProductVariantParentContainer {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .addUpdateProductVariantRow {
+    flex-direction: column;
+  }
+}
+
+.addUpdateProductVariantCloseModalContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.addUpdateProductVariantCloseModalContainer h3 {
+  font-size: large;
+}
+.addUpdateProductVariantModalCloseModal {
+  width: max-content;
+  margin: 0;
+  font-family: sans-serif;
+  font-weight: bold;
+  border: 1px solid #ed54a4;
+  color: #ed54a4;
+  padding: 1% 2.5%;
+  border-radius: 2px;
+}
+.addUpdateProductVariantModalCloseModal:hover {
+  background-color: #ed54a4;
+  color: white;
+}
+
+.error-text {
+  color: red;
+  font-size: smaller;
+  margin-top: 5px;
+  font-weight: bold;
+}

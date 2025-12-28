@@ -1,0 +1,186 @@
+.addProductPageContainer {
+  width: 70vw;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: absolute;
+  top: 7%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 9999px #21212179;
+  font-family: sans-serif;
+}
+
+.addProductDisplayHorizontally {
+  min-width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.addProductDisplayVertically{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.addProductInputsDiv{
+  min-width: 46%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.addProductInputsDiv span, .addProductDisplayVertically span{
+  color: red;
+  font-size: smaller;
+  font-family: sans-serif;
+  font-weight: bold;
+  margin-top: 4px;
+}
+.addProductPageCloseModal{
+  text-align: center !important;
+  height: 10px !important;
+  padding: 2vh 1vw !important;
+  display: flex;
+  align-items: center;
+}
+.addProductPageTitle {
+  text-align: center;
+  margin: 1vh 0;
+  color: #333;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.addProductPageForm {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.addProductPageLeftColumn{
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+  margin-bottom: 1vh;
+}
+.addProductPageRightColumn{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+}
+
+.addProductPageInput,
+.addProductPageSelect,
+.addProductPageFileInput {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+.addProductDisplayVertically textarea{
+  line-height: 1.5;
+}
+.addProductPageInput:focus,
+.addProductPageSelect:focus,
+.addProductPageFileInput:focus {
+  border-color: #ed54a4;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+.addProductPageSelect[multiple] {
+  height: 180px;
+  resize: vertical;
+  margin-bottom: 1vh;
+}
+
+
+.addProductPageBtnContainer{
+  display: flex;
+  flex-direction: row;
+  gap: 1vw;
+  margin-top: 2vh;
+  justify-content: center;
+}
+.addProductPageSubmitButton,
+.addProductPageAddButton {
+  padding: 1.5% 2%;
+  font-size: medium;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.addProductPageSubmitButton {
+  background-color: #ed54a4;
+  color: #fff;
+}
+
+.addProductPageAddButton {
+  background-color: white;
+  color: #ed54a4;
+  border: 1px solid #ed54a4;
+}
+
+.addProductPageProductVariant {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+.addProductPageFileInput {
+  padding: 12px;
+  background-color: #eef3fc;
+}
+
+.addProductPageLabel {
+  font-size: 16px;
+  font-weight: bold;
+  color: #444;
+}
+
+.addProductPageMessage {
+  text-align: center;
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .addProductDisplayHorizontally {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .addProductPageProductVariant {
+    flex-direction: column;
+  }
+
+  .addProductPageAddButton,
+  .addProductPageSubmitButton {
+    width: 100%;
+  }
+}
+.addProductPageCategoriesDiv{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}

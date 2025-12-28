@@ -1,0 +1,49 @@
+.reviewCardContainer {
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    padding: 16px;
+    max-width: 10vw;
+    border: 1px solid #e0e0e0;
+  }
+  
+  .reviewCardHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .reviewCardAvatar {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  
+  .reviewCardName {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  .reviewCardStars {
+    display: flex;
+    gap: 4px;
+  }
+  
+  .reviewCardsStarFilled {
+    color: #ed54a4;
+  }
+  
+  .reviewCardsStarEmpty {
+    color: #d1d5db;
+  }
+  
+  .reviewCardComment {
+    color: #4b5563;
+    margin-top: 8px;
+    font-size: 0.95rem;
+  }
+  

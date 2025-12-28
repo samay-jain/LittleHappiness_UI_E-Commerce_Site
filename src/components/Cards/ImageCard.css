@@ -1,0 +1,15 @@
+.imageCardParentContainer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2vh;
+    cursor: pointer;
+}
+.imageCardDisplayImage{
+    max-width: 88%;
+    height: 100%;
+
+    border: none;
+    border-radius: 10px;
+}

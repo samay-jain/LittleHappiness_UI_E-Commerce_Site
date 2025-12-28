@@ -1,0 +1,28 @@
+.customerLandingPageParentContainer{
+    width: 100%;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    /* overflow-y: scroll; */
+}
+.customerLandingPageParentRow{
+    /* width: 100%; */
+    /* height: inherit; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.customerLandingPageColumn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 4vh;
+    margin-top: 2vh;
+}
+
+.customerLandingPageColumn a{
+    text-decoration: none;
+    color: black;
+}

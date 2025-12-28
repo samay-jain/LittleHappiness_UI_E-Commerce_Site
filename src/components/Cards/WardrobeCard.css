@@ -1,0 +1,34 @@
+.wardrobeCardParentContainer{
+    max-width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 6vh;
+    padding-bottom: 0.9vh;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+}
+.wardrobeCardParentColumn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.wardrobeCardRow{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.wardrobeCardRow h4{
+    margin: 0;
+}
+.wardrobeImg{
+    max-width: 25%;
+    height: auto;
+}

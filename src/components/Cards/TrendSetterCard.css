@@ -1,0 +1,33 @@
+.trendSetterCardParentContainer{
+    max-width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 6vh;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.trendSetterCardParentColumn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.trendSetterCardRow{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.trendSetterCardRow h4{
+    margin-top: 0;
+}
+.trendSetterCardImage{
+    max-width: 32%;
+    height: auto;
+}

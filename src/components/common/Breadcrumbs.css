@@ -1,0 +1,30 @@
+.breadcrumbs {
+    font-size: smaller;
+    max-width: 1200px;
+    margin: 3px auto;
+}
+
+.breadcrumbs > * {
+    display: inline-flex;
+    align-items: center; 
+    margin-right: 10px;
+}
+
+.breadcrumbs .crumb:after {
+    content: '>';
+    margin-left: 10px;
+    color: #b5b5b5; 
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.breadcrumbs .crumb:last-child:after {
+    display: none;
+}
+
+.breadcrumbs .crumb a {
+    color: #676767;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: sans-serif;
+}

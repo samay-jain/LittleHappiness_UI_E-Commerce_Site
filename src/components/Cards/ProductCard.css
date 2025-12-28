@@ -1,0 +1,174 @@
+.productCardParent {
+    width: 18.8vw;
+    min-height: 65vh;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.productCardParent:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.productCardColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+.productCardImage img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.productCardDetails {
+    width: 100%;
+    text-align: center;
+    margin: 0.2vh;
+}
+
+.productCardTitle {
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: bold;
+    text-align: left;
+}
+.productCardBrand{
+    color: rgb(97, 97, 97);
+    font-weight: bold;
+}
+.productCardDescription{
+    color: rgb(109, 109, 109);
+}
+.productCardPrice{
+    font-weight: bold;
+}
+.productCardBrand, .productCardDescription, .productCardPrice {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    text-align: left;
+}
+
+
+
+.productCardBtnsContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.productCardAddToCartBtn {
+    width: 49%;
+    height: 100%;
+    padding: 0.5rem 0.5rem;
+    color: #ed54a4;
+    background-color: white;
+    border: 1px solid #ed54a4;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    font-weight: 550;
+    margin-top: 1vh;
+    font-size:smaller;
+}
+/* .productCardAddToCartBtn:hover {
+    background-color: #ed54a4;
+    color: white;
+} */
+.productCardBuyNowBtn{
+    width: 49%;
+    height: 100%;
+    margin: 0;
+    padding: 0.5rem 0.5rem;
+    background-color: #ed54a4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    font-weight: 550;
+    margin-top: 1vh;
+    font-size: smaller;
+}
+/* .productCardBuyNowBtn:hover {
+    color: #c2185b;
+    background-color: white;
+    border: 1px solid #ed54a4;
+} */
+
+
+
+
+
+
+.productCardVariantSelector {
+    position: absolute;
+    bottom: 9vh; 
+    width: inherit;
+    background: white;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px -4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+    opacity: 1;
+    transform: translateY(0%);
+    z-index: 10;
+    text-align: center;
+}
+.productCardSizeOptions {
+    margin-bottom: 1vh;
+    font-weight: bold;
+    font-size: 14px;
+}
+.productCardSizeOptions, .productCardColorOptions {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.productCardSizeBlock {
+    cursor: pointer;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+.productCardSizeBlock.selected {
+    background-color: #ed54a4;
+    color: white;
+    border-color: #ed54a4;
+    font-weight: bold;
+    transform: scale(1.1);
+}
+.productCardColorBlock {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+.productCardColorBlock.selected {
+    border: 2px solid #ed54a4;
+    transform: scale(1.2);
+}
+.productCardSizeBlock:hover, .productCardColorBlock:hover {
+    transform: scale(1.1);
+    transition: all 0.2s ease-in-out;
+}
+.productCardSizeBlock:hover {
+    box-shadow: 0px 2px 8px rgba(237, 84, 164, 0.3);
+}

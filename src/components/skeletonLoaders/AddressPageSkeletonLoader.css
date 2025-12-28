@@ -1,0 +1,149 @@
+.addressPageSkeletonContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    min-height: 80vh;
+    background-color: rgb(246, 246, 246);
+  }
+  
+  .addressPageSkeletonContentWrapper {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .addressPageSkeletonCardsContainer {
+    width: 52%;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .addressPageSkeletonCardsHeadingContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .addressPageSkeletonCardsHeading {
+    width: 50%;
+    height: 20px;
+    background: #ddd;
+    margin-bottom: 20px;
+    border-radius: 4px;
+  }
+  
+  .addressPageSkeletonCards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #ffffff;
+  }
+  
+  .addressPageSkeletonCard {
+    width: 36%;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .addressPageSkeletonText {
+    background: #ddd;
+    border-radius: 4px;
+  }
+  
+  .addressPageSkeletonTitle {
+    width: 70%;
+    height: 25px;
+    margin-bottom: 10px;
+  }
+  
+  .addressPageSkeletonSubText {
+    width: 90%;
+    height: 15px;
+    margin-bottom: 5px;
+  }
+  .subtext1{
+    width: 50%;
+  }
+  .subtext2{
+    width: 80%;
+  }
+  .subtext3{
+    width: 35%;
+  }
+  .subtext4{
+    width: 60%;
+  }
+  
+  .addressPageSkeletonAddressCardBtnContainer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+
+  
+  .addressPageSkeletonFormContainer {
+    width: 36%;
+    max-height: max-content;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+  }
+  
+  .addressPageSkeletonFormHeading {
+    width: 50%;
+    height: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .addressPageSkeletonInput {
+    width: 100%;
+    height: 35px;
+    background: #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    animation: shimmer 1.5s infinite linear, dimBright 1.5s infinite alternate ease-in-out;
+    transition: background 0.3s ease-in-out;
+  }
+  .addressPageSkeletonText, .addressPageSkeletonButton, .addressPageSkeletonTitle, .addressPageSkeletonCardsHeading{
+    animation: shimmer 1.5s infinite linear, dimBright 1.5s infinite alternate ease-in-out;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .addressPageSkeletonFieldsRow {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .addressPageSkeletonFormBtnHolder {
+    display: flex;
+    justify-content: space-between;
+  }
+  .addressPageSkeletonButton {
+    width: 45%;
+    height: 30px;
+    background: #ccc;
+    border-radius: 4px;
+  }
+
+
+@keyframes dimBright {
+    0% {
+        filter: brightness(0.9);
+    }
+    100% {
+        filter: brightness(1.1);
+    }
+}
